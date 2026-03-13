@@ -1,0 +1,1 @@
+# sanjoseminar.highschool
